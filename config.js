@@ -6,6 +6,6 @@ const GAME_CONFIG = {
   {until:40, interval:[1.5,2.2], burst:[1,2], weights:{normal:6,fail:2,escape:2}},
   {until:60, interval:[1.2,1.8], burst:[2,4], weights:{normal:5,fail:3,escape:3}}
  ],
- assets:{sheep:'',background:'',jump:'',fail:'',escape:'',results:{exact:'',close:'',miss:''}}
+ assets:{sheep:'assets/sheep.png',background:'',jump:'',fail:'',escape:'',results:{exact:'',close:'',miss:''}}
 };
 if(typeof module!=='undefined') module.exports=GAME_CONFIG;
